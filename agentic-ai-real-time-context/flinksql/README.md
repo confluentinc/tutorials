@@ -243,7 +243,13 @@ INSERT INTO customer_communications
 Try extending the agent:
 
 - **Add more context.** Enable RTCE on other topics, like shipments or customer profiles, and have the agent use `listTopics` and `getMetadata` to discover them.
+- **Serve real customer data.** This tutorial inserts orders by hand. To keep an RTCE topic current from a real database, see the [Streamhouse for Change Data Capture](https://developer.confluent.io/confluent-tutorials/cdc-capture-postgres/) series, which builds a customer 360 topic from Postgres and serves it with Lightning Tables.
 - **Route issues.** Linear's MCP server accepts parameters like labels and assignees. Prompt the agent to route PLATINUM customers' issues to a specific label or assignee.
+
+## Related Streamhouse tutorials
+
+* **[Streamhouse for Change Data Capture](https://developer.confluent.io/confluent-tutorials/cdc-capture-postgres/).** Capture changes from Postgres into Kafka, join them into a continuously updated customer 360 with Flink SQL, and serve it through Lightning Tables and Iceberg.
+* **[Streamhouse for Analytics](https://developer.confluent.io/confluent-tutorials/analytics-tableflow/).** Land a Kafka topic in Iceberg with Tableflow, query it with Spark, and serve computed results with Lightning Tables.
 
 ## Clean up
 

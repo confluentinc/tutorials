@@ -1,0 +1,20 @@
+{
+  "name": "PostgresCdcSource",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "tasks.max": "1",
+    "database.hostname": "postgres",
+    "database.port": "5432",
+    "database.user": "postgres",
+    "database.password": "postgres",
+    "database.dbname": "store",
+    "plugin.name": "pgoutput",
+    "topic.prefix": "store",
+    "table.include.list": "public.customers,public.orders,public.support_tickets",
+    "snapshot.mode": "initial",
+    "decimal.handling.mode": "double",
+    "tombstones.on.delete": "true",
+    "topic.creation.default.replication.factor": "3",
+    "topic.creation.default.partitions": "1"
+  }
+}

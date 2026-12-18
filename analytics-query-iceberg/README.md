@@ -99,6 +99,11 @@ Wait a minute and re-run the `SELECT *` cell. New rows appear because the Datage
 
 Querying Iceberg with Spark covers the historical side. In [Part 3](https://developer.confluent.io/confluent-tutorials/analytics-lightning-queries/), you'll build a dashboard that combines live data (via lightning queries) with historical data (via Spark on this Iceberg table), both derived from the same stream of trades.
 
+## Related Streamhouse tutorials
+
+* **[Streamhouse for Change Data Capture](https://developer.confluent.io/confluent-tutorials/cdc-capture-postgres/).** Capture changes from Postgres into Kafka, join them into a continuously updated customer 360 with Flink SQL, and serve it through Lightning Tables and Iceberg.
+* **[Streamhouse for AI Agents](https://developer.confluent.io/confluent-tutorials/agentic-ai-model-tool-setup/flinksql/).** Build a Flink SQL streaming agent that calls an LLM and MCP tools, and grounds its decisions in current state served by Lightning Tables.
+
 ## Clean up
 
 Continue to [Part 3](https://developer.confluent.io/confluent-tutorials/analytics-lightning-queries/), where you'll query real-time data with lightning queries. Leave the Confluent Cloud resources running. Part 3 uses the same environment and cluster, and the Datagen connector needs to keep producing trades.

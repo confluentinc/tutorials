@@ -234,6 +234,11 @@ You should see a JSON response with the status and the action taken. In the [Lin
 
 You've created the models and tool and confirmed they work. Continue to [Part 2](https://developer.confluent.io/confluent-tutorials/agentic-ai-streaming-agent/flinksql/) of this tutorial series.
 
+## Related Streamhouse tutorials
+
+* **[Streamhouse for Change Data Capture](https://developer.confluent.io/confluent-tutorials/cdc-capture-postgres/).** Capture changes from Postgres into Kafka, join them into a continuously updated customer 360 with Flink SQL, and serve it through Lightning Tables and Iceberg.
+* **[Streamhouse for Analytics](https://developer.confluent.io/confluent-tutorials/analytics-tableflow/).** Land a Kafka topic in Iceberg with Tableflow, query it with Spark, and serve computed results with Lightning Tables.
+
 ## Clean up
 
 If you aren't continuing to Part 2, delete the `agentic-ai-env` environment to clean up the Confluent Cloud infrastructure created for this tutorial. Run the following command in your terminal to get the environment ID of the form `env-123456` corresponding to the environment named `agentic-ai-env`:

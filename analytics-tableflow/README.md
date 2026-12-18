@@ -125,7 +125,12 @@ confluent tableflow topic describe stock-trades --cluster <CLUSTER_ID>
 
 Wait for the `Phase` to change from `PENDING` to `RUNNING`. From then on, every record produced to `stock-trades` is written to an Iceberg table.
 
-You now have a live Iceberg table, and you didn't write any code to create it. In [Part 2](https://developer.confluent.io/confluent-tutorials/analytics-query-iceberg/) of this series, you'll query that table with Spark.
+You now have a live Iceberg table, and you didn't write any code to create it. The topic here is fed by a data generator. To feed one from a database instead, see the [Streamhouse for Change Data Capture](https://developer.confluent.io/confluent-tutorials/cdc-capture-postgres/) series. In [Part 2](https://developer.confluent.io/confluent-tutorials/analytics-query-iceberg/) of this series, you'll query that table with Spark.
+
+## Related Streamhouse tutorials
+
+* **[Streamhouse for Change Data Capture](https://developer.confluent.io/confluent-tutorials/cdc-capture-postgres/).** Capture changes from Postgres into Kafka, join them into a continuously updated customer 360 with Flink SQL, and serve it through Lightning Tables and Iceberg.
+* **[Streamhouse for AI Agents](https://developer.confluent.io/confluent-tutorials/agentic-ai-model-tool-setup/flinksql/).** Build a Flink SQL streaming agent that calls an LLM and MCP tools, and grounds its decisions in current state served by Lightning Tables.
 
 ## Clean up
 

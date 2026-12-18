@@ -368,6 +368,11 @@ Both tabs are derived from the same stream of trades, but they answer different 
 
 Pairing the two avoids forcing one system to do both jobs. Spark is well suited to scanning large volumes of history but is a poor fit for serving many frequent queries. Lightning queries serve fresh, precomputed results quickly but don't hold the full history. Because both read from the same Kafka topic of trades, there's no export job or second database to keep in sync, and the live and historical views stay consistent with each other.
 
+## Related Streamhouse tutorials
+
+* **[Streamhouse for Change Data Capture](https://developer.confluent.io/confluent-tutorials/cdc-capture-postgres/).** Capture changes from Postgres into Kafka, join them into a continuously updated customer 360 with Flink SQL, and serve it through Lightning Tables and Iceberg.
+* **[Streamhouse for AI Agents](https://developer.confluent.io/confluent-tutorials/agentic-ai-model-tool-setup/flinksql/).** Build a Flink SQL streaming agent that calls an LLM and MCP tools, and grounds its decisions in current state served by Lightning Tables.
+
 ## Clean up
 
 Stop the dashboard with `Ctrl+C`. Stop the Spark container from Part 2 by running the following from the top-level `tutorials` directory:
