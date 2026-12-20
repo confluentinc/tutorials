@@ -1,5 +1,5 @@
 streamlit>=1.37
-requests>=2.31
+requests>=2.33.0
 pandas>=2.0
 plotly>=5.20
 wordcloud>=1.9
